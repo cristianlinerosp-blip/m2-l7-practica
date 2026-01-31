@@ -1,0 +1,14 @@
+Ver version de git instalada
+git --version
+
+git config --global user.name "Cristian Lineros"
+
+git config --global user.email "cristian.lineros.p@gmail.com"
+
+git config --list
+
+1 Iniciar git en el proyecto
+git init
+
+3. Verificar estado del proyecto
+git status
